@@ -1,0 +1,24 @@
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Duplicate dataset archive
+archive (2).zip
